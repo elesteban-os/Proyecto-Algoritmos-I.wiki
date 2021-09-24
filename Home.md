@@ -1,0 +1,2 @@
+### Descripcion del Problema
+Mediante este proyecto se desea aplicar y profundizar conceptos vistos en clase, como estructuras de datos, para esto se quiere desarrollar un juego llamado math socket, el cual consiste en que dos jugadores deben lanzar un dado por turnos, para poder avanzar por un tablero que contiene diferentes tipos de casillas, que son generadas aleatoriamente al iniciar una nueva partida.

@@ -61,4 +61,4 @@ Algoritmos de la clase SquareFactory.
                          hasta que se llega a i = 15 donde se hace algo similar a la primera iteracion, se agrega una casilla goal sin embargo aqui se 
                          evita agregar una coma al string.
 -       createBoard(String id): recibe un string con diferentes tipos de casillas, el cual separa en un array para luego en un for agregar cada casilla a 
-                         una lista, dandoles la posicion correspondiente segunel numero de casilla por el que va.
+                                una lista, dandoles la posicion correspondiente segunel numero de casilla por el que va.

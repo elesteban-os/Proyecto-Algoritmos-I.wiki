@@ -64,5 +64,9 @@ Algoritmos de la clase SquareFactory.
                                 una lista, dandoles la posicion correspondiente segunel numero de casilla por el que va.
 
 Algoritmos de la clase GameBoard.
--       GameBoard: método constructor.
--       
+-       GameBoard(): método constructor.
+
+Algoritmos de la clase Movimiento.
+-       Movimiento(): método constructor.
+-       run(): método que permite crear el hilo y llama al método move
+-       move(): método que permite realizar el movimiento de los jugadores sobre el tablero. Lo que hace es verificar el turno del jugador y en base a eso se mueve cierta ficha, se hace uso de una variable line para poder saber en que fila o linea del tablero se encuentra para saber si se debe mover hacia la derecha o hacia la izquierda, así mismo se debe verificar si esta en las casillas de los bordes para que pueda bajar. Esto aplica para ambos jugadores.     

@@ -24,7 +24,7 @@ Algoritmos de la clase reader.
 -	run(): función que lee los mensajes y los descodifica. 
 
 Algoritmos de la clase sender.
-`-	sender(DataOutputStream output): método constructor.`
+-	sender(DataOutputStream output): método constructor.
 -	startSender(String message): función que envía mensajes por medio de los sockets.
 
 Algoritmos de la clase Square.

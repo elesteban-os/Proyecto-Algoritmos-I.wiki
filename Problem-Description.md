@@ -62,3 +62,7 @@ Algoritmos de la clase SquareFactory.
                          evita agregar una coma al string.
 -       createBoard(String id): recibe un string con diferentes tipos de casillas, el cual separa en un array para luego en un for agregar cada casilla a 
                                 una lista, dandoles la posicion correspondiente segunel numero de casilla por el que va.
+
+Algoritmos de la clase GameBoard.
+-       GameBoard: método constructor.
+-       

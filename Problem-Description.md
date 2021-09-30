@@ -4,13 +4,9 @@ Mediante este proyecto se desea aplicar y profundizar conceptos vistos en clase,
 ### Descripción de algoritmos realizados.
 Algoritmos de la clase Interface.
 -	createServer(): Función que crea un servidor al momento de presionar el botón de “crear partida”.
-
 -	setWaitingClose(): Función que cierra labels de la espera de la unión entre sockets y abre las características de la pantalla de juego.
-
 -	createClient(): función que crea un socket para el cliente.
-
 -	setEnemyName(String name): función que coloca el nombre del enemigo en la interfaz.
-
 -	setInterface(Interface inter): función que coloca la interfaz actual como atributo.
 
 Algoritmos de la clase Server.
@@ -71,9 +67,9 @@ Algoritmos de la clase GameBoard.
 -       GameBoard(): método constructor.
 
 Algoritmos de la clase Movimiento.
--       Movimiento(): método constructor.
--       run(): método que permite crear el hilo y llama al método move
--       move(): método que permite realizar el movimiento de los jugadores sobre el tablero. Lo que hace es verificar el turno del jugador y en base a 
+- Movimiento(): método constructor.
+- run(): método que permite crear el hilo y llama al método move
+- move(): método que permite realizar el movimiento de los jugadores sobre el tablero. Lo que hace es verificar el turno del jugador y en base a 
         eso se mueve cierta ficha, se hace uso de una variable line para poder saber en que fila o linea del tablero se encuentra para saber si se debe 
         mover hacia la derecha o hacia la izquierda, así mismo se debe verificar si esta en las casillas de los bordes para que pueda bajar. Esto aplica 
         para ambos jugadores.     

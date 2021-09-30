@@ -1,8 +1,8 @@
-### Descripción del Problema
+# Descripción del Problema
 Mediante este proyecto se desea aplicar y profundizar conceptos vistos en clase, como estructuras de datos, para esto se quiere desarrollar un juego llamado Math Socket, el cual consiste en que dos jugadores deben lanzar un dado por turnos, para poder avanzar por un tablero que contiene diferentes tipos de casillas, que son generadas aleatoriamente al iniciar una nueva partida.
 
-### Descripción de algoritmos realizados.
-## Algoritmos de la clase Interface.
+# Descripción de algoritmos realizados.
+Algoritmos de la clase Interface.
 - createServer(): Función que crea un servidor al momento de presionar el botón de “crear partida”.
 - setWaitingClose(): Función que cierra labels de la espera de la unión entre sockets y abre las características de la pantalla de juego.
 - createClient(): función que crea un socket para el cliente.

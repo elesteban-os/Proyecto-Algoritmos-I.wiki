@@ -4,9 +4,13 @@ Mediante este proyecto se desea aplicar y profundizar conceptos vistos en clase,
 ### Descripción de algoritmos realizados.
 Algoritmos de la clase Interface.
 -	createServer(): Función que crea un servidor al momento de presionar el botón de “crear partida”.
+
 -	setWaitingClose(): Función que cierra labels de la espera de la unión entre sockets y abre las características de la pantalla de juego.
+
 -	createClient(): función que crea un socket para el cliente.
+
 -	setEnemyName(String name): función que coloca el nombre del enemigo en la interfaz.
+
 -	setInterface(Interface inter): función que coloca la interfaz actual como atributo.
 
 Algoritmos de la clase Server.

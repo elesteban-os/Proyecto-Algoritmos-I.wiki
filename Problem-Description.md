@@ -2,38 +2,38 @@
 Mediante este proyecto se desea aplicar y profundizar conceptos vistos en clase, como estructuras de datos, para esto se quiere desarrollar un juego llamado Math Socket, el cual consiste en que dos jugadores deben lanzar un dado por turnos, para poder avanzar por un tablero que contiene diferentes tipos de casillas, que son generadas aleatoriamente al iniciar una nueva partida.
 
 # Descripción de algoritmos realizados.
-Algoritmos de la clase Interface.
+## Algoritmos de la clase Interface.
 - createServer(): Función que crea un servidor al momento de presionar el botón de “crear partida”.
 - setWaitingClose(): Función que cierra labels de la espera de la unión entre sockets y abre las características de la pantalla de juego.
 - createClient(): función que crea un socket para el cliente.
 - setEnemyName(String name): función que coloca el nombre del enemigo en la interfaz.
 - setInterface(Interface inter): función que coloca la interfaz actual como atributo.
 
-Algoritmos de la clase Server.
+## Algoritmos de la clase Server.
 - Start(int puerto, Interface inter): función que inicia el servidor con los métodos de lectura y escritura de strings.
 - startSendServ(String messaage): función que envía un mensaje por medio de los sockets.
 
-Algoritmos de la clase Client.
+## Algoritmos de la clase Client.
 - startClient(int port, Interface interfaz): función que inicia el cliente con los métodos de lectura y escritura.
 - startSendCli(String messaage): función que envía un mensaje por medio de los sockets.
 
-Algoritmos de la clase reader.
+## Algoritmos de la clase reader.
 - reader(DataInput Stream input, Interface interfaz): método constructor.
 - reader(DataInputStream input): método constructor.
 - getToReturn(): función que retorna el último string que retornó el reader.
 - run(): función que lee los mensajes y los descodifica. 
 
-Algoritmos de la clase sender.
+## Algoritmos de la clase sender.
 - sender(DataOutputStream output): método constructor.
 - startSender(String message): función que envía mensajes por medio de los sockets.
 
-Algoritmos de la clase Square.
+## Algoritmos de la clase Square.
 - Square(String kind, int x, int y): constructor que asigna el tipo de casilla y la posicion introducidos a la casilla, dependiendo del tipo de 
 casilla carga una imagen con la cual crea un label con las posiciones x, y introducidas.
 - getKind(): retorna el tipo de la casilla.
 - getLabel(): retorna el label de la casilla.
 
-Algoritmos de la clase DoubleNode.
+## Algoritmos de la clase DoubleNode.
 - DoubleNode(DoubleNode p, Suare square, DoubleNode n): constructor que asigna la casilla y nodos anterior y posterior a si mismo introducidos.
 - getSquare(): retorna la casilla del nodo.
 - getPrev(): retorna el nodo anterior.
@@ -41,13 +41,13 @@ Algoritmos de la clase DoubleNode.
 - getNext(): retorna el siguiente nodo.
 - setNext(DoubleNode next): asigna el nodo introducido como el siguiente a si mismo.
 
-Algoritmos de la clase DoubleLinkedList.
+## Algoritmos de la clase DoubleLinkedList.
 - DoubleLinkedList(): constructor que crea una lista con cabeza y cola nulos.
 - isEmpty(): verifica si la cabeza de la lista es nula y retorna el resultado.
 - addSquare(Square square): agrega la casilla introducida al final de la lista.
 - getHead(): retorna el nodo correspondiente a la cabeza de la lista.
 
-Algoritmos de la clase SquareFactory.
+## Algoritmos de la clase SquareFactory.
 - generateBoard(): genera un numero aleatorio, entre 0 y 6, que son las casillas trampa que se van a tener, se resta 8 menos el numero de casillas 
                          trampa obtenido para saber cuantas casillas tunel se van a tener, y se almacena que se va a tener 8 casillas reto, se entra en 
                          un for que se va a ejecutar desde que i sea 0, sumando 1 a i por iteracion hasta que i sea igual a 16 que es el numero de 
@@ -64,7 +64,7 @@ Algoritmos de la clase SquareFactory.
                                 una lista, dandoles la posicion correspondiente segunel numero de casilla por el que va.
 
 
-Algoritmos de la clase Movimiento.
+## Algoritmos de la clase Movimiento.
 - Movimiento(): método constructor.
 - run(): método que permite crear el hilo y llama al método move
 - move(): método que permite realizar el movimiento de los jugadores sobre el tablero. Lo que hace es verificar el turno del jugador y en base a 
